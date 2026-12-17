@@ -4,23 +4,21 @@
 
 
 An end-to-end Python, SQL, and Power BI portfolio project analyzing 200,000 quick-commerce orders across 60 dark stores in 6 Indian metro and Tier-2 cities. The project evaluates order cancellations, pre-pack vs. post-pack operational waste, delivery SLA breaches, and peak-hour bottlenecks to generate actionable logistics and inventory recommendations.
-
-📑 Table of Contents
-
-1. About This Project
-2. Problem Statement
-3. Business Questions
-4. Dataset Overview
-5. Project Structure
-6. Methodology
-7. Dashboard Preview
-8. Key Findings
-9. Overall KPI Summary
-10. Business Recommendations
-11. Technical Specifications
-12. How to Review the Project
-13. Limitations
-14. Author
+## 📑 Table of Contents
+1. [About This Project](#about-this-project)
+2. [Problem Statement](#problem-statement)
+3. [Business Questions](#business-questions)
+4. [Dataset Overview](#dataset-overview)
+5. [Project Structure](#project-structure)
+6. [Methodology](#methodology)
+7. [Dashboard Preview](#dashboard-preview)
+8. [Key Findings](#key-findings)
+9. [Overall KPI Summary](#overall-kpi-summary)
+10. [Business Recommendations](#business-recommendations)
+11. [Technical Specifications](#technical-specifications)
+12. [How to Review the Project](#how-to-review-the-project)
+13. [Limitations](#limitations)
+14. [Author](#author)
 
 About This Project
 
