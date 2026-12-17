@@ -221,5 +221,5 @@ Limitations
 Author
 
 Yash Shrivastava
-• GitHub: 
-• LinkedIn: 
+• GitHub: https://github.com/yash-shrivastava03
+• LinkedIn: www.linkedin.com/in/yash-shrivastava03
