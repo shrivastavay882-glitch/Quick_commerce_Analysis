@@ -1,0 +1,61 @@
+store_id,city,zone,store_tier,rider_fleet_size
+DS001,Mumbai,West,Tier 3,26
+DS002,Mumbai,West,Tier 3,20
+DS003,Mumbai,West,Tier 2,13
+DS004,Mumbai,West,Tier 3,10
+DS005,Mumbai,West,Tier 3,28
+DS006,Mumbai,West,Tier 1,30
+DS007,Mumbai,West,Tier 2,22
+DS008,Mumbai,West,Tier 3,18
+DS009,Mumbai,West,Tier 2,19
+DS010,Mumbai,West,Tier 2,31
+DS011,Bengaluru,South,Tier 1,10
+DS012,Bengaluru,South,Tier 1,23
+DS013,Bengaluru,South,Tier 3,15
+DS014,Bengaluru,South,Tier 3,25
+DS015,Bengaluru,South,Tier 2,9
+DS016,Bengaluru,South,Tier 3,35
+DS017,Bengaluru,South,Tier 3,29
+DS018,Bengaluru,South,Tier 2,13
+DS019,Bengaluru,South,Tier 1,23
+DS020,Bengaluru,South,Tier 2,12
+DS021,Delhi Ncr,North,Tier 2,18
+DS022,Delhi Ncr,North,Tier 2,35
+DS023,Delhi Ncr,North,Tier 2,10
+DS024,Delhi Ncr,North,Tier 1,21
+DS025,Delhi Ncr,North,Tier 1,27
+DS026,Delhi Ncr,North,Tier 1,21
+DS027,Delhi Ncr,North,Tier 2,34
+DS028,Delhi Ncr,North,Tier 3,20
+DS029,Delhi Ncr,North,Tier 2,10
+DS030,Delhi Ncr,North,Tier 3,16
+DS031,Indore,Central,Tier 3,31
+DS032,Indore,Central,Tier 2,18
+DS033,Indore,Central,Tier 2,25
+DS034,Indore,Central,Tier 1,11
+DS035,Indore,Central,Tier 1,30
+DS036,Indore,Central,Tier 2,30
+DS037,Indore,Central,Tier 2,15
+DS038,Indore,Central,Tier 2,29
+DS039,Indore,Central,Tier 2,9
+DS040,Indore,Central,Tier 1,11
+DS041,Pune,West,Tier 2,26
+DS042,Pune,West,Tier 2,21
+DS043,Pune,West,Tier 3,24
+DS044,Pune,West,Tier 2,25
+DS045,Pune,West,Tier 2,30
+DS046,Pune,West,Tier 1,16
+DS047,Pune,West,Tier 2,35
+DS048,Pune,West,Tier 2,14
+DS049,Pune,West,Tier 3,8
+DS050,Pune,West,Tier 1,14
+DS051,Hyderabad,South,Tier 2,33
+DS052,Hyderabad,South,Tier 2,16
+DS053,Hyderabad,South,Tier 2,22
+DS054,Hyderabad,South,Tier 2,29
+DS055,Hyderabad,South,Tier 2,19
+DS056,Hyderabad,South,Tier 1,30
+DS057,Hyderabad,South,Tier 1,10
+DS058,Hyderabad,South,Tier 2,10
+DS059,Hyderabad,South,Tier 2,28
+DS060,Hyderabad,South,Tier 2,12
